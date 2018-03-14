@@ -25,6 +25,7 @@ Gameplay Mechanics:
 
 Contributing:
 * There are 2 development branches: game-dev and server-dev
+* Pull request should be made to either game-dev or server-dev based on the feature
 * These branches can be merged into dev (staging), and if everything works it can go to master
 
 Attendees:
