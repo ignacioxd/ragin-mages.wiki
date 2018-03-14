@@ -23,6 +23,10 @@ Gameplay Mechanics:
 * Server is using Express (Nodejs) and SocketIO
 * Shield character could be 50% to block, better resistance against some attacks
 
+Contributing:
+* There are 2 development branches: game-dev and server-dev
+* These branches can be merged into dev (staging), and if everything works it can go to master
+
 Attendees:
 * ignacioxd
 * Laura
