@@ -3,6 +3,9 @@ Next Steps:
 * When ready, the player can joing the world and begin shooting everyone else
 * Add health bar and player handle above their character
 * Server - SocketIO (Issac)
+* Mobile version
+* Title Screen - [Start Single player] [Start Multi player] [Options] [Credits] [Quit] (Pepper, Laura)
+* Character select screen
 
 Future Ideas:
 * More maps
