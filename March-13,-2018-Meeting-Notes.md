@@ -2,12 +2,12 @@ Next Steps:
 * AI for single player / offline version of the game (Doug Sherbon, Laura)
 * When ready, the player can joing the world and begin shooting everyone else
 * Add health bar and player handle above their character
-* Multiplayer basic version
+* Server - SocketIO (Issac)
 
 Future Ideas:
 * More maps
 * Achievements (IndexDB) (Adam Usman)
-* Score (IndexDB)
+* Score (IndexDB) (Adam Usman)
 * Powerups
 
 Gameplay Mechanics:
@@ -15,3 +15,19 @@ Gameplay Mechanics:
 * Spawn AI with low connections, these spawn reduce as people connect
 * Characters will have attributes like: speed, range, health, fire rate
 * Various characters will have type advantages over others
+* Server is using Express (Nodejs) and SocketIO
+* Shield character could be 50% to block, better resistance against some attacks
+
+Attendees:
+* ignacioxd
+* Laura
+* Minh-Tuan Ta
+* Adnan Usman
+* Issac
+* Doug Sherbon
+* Brian F.
+* Pepper
+* Levi
+* Scott
+
+(Sorry if anyone was missed)
