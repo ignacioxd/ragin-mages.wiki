@@ -4,7 +4,7 @@ Next Steps:
 * Add health bar and player handle above their character
 * Server - SocketIO (Issac)
 * Mobile version
-* Title Screen - [Start Single player] [Start Multi player] [Options] [Credits] [Quit] (Pepper, Laura)
+* Title Screen - [Start Single player] [Start Multi player] [Options] [Credits] (Pepper, Laura)
 * Character select screen
 
 Future Ideas:
