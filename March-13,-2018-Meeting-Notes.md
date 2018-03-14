@@ -12,6 +12,8 @@ Future Ideas:
 * Achievements (IndexDB) (Adam Usman)
 * Score (IndexDB) (Adam Usman)
 * Powerups
+* Unlock character classes (kills, in app purchases)
+* PWA shortcut on home screen
 
 Gameplay Mechanics:
 * Come and go anytime
