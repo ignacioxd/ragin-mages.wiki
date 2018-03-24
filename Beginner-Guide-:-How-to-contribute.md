@@ -34,7 +34,7 @@ Fork over the Ragin' Mages repo, go into `/gosch-game/game/` with CL and type `g
 When you have made changes and would like to submit them for a Pull Request into the main repo, first type `git fetch` to fetch the latest commits from the dev branch that might have been merged while you were working. Now type `git pull` to merge the files. 
 
 
-Then commit your changes with `git add filesToCommit` then git commit when you are ready. To see the files waiting to be added to a commit, type `git status`. If there is no issue with the commit, type `git push yourname game-dev`. This will push the commit to your fork on github.
+Then commit your changes with `git add filesToCommit` then `git commit` when you have added all of the files you'd like to commit. To see the files waiting to be added to a commit, type `git status`. If there is no issue with the commit, type `git push yourname game-dev`. This will push the commit to your fork on github.
 
 
 
