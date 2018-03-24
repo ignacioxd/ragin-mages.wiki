@@ -8,7 +8,7 @@ Navigate to the folder in CL (command line) by next typing `cd gosch-game/game`
 
 This is the central area for the project, where dependencies are stored.
 
-To install dependencies needed for the project, in CL, make sure you are in dir `/c/udac/version-control/gosch-game/game` Then type `npm install` or `yarn install` if you have Yarn installed. For instructions on how to install yarn, go [here](https://chocolatey.org/packages/yarn).
+To install dependencies needed for the project, in CL, make sure you are in dir `/gosch-game/game` Then type `npm install` or `yarn install` if you have Yarn installed. For instructions on how to install yarn, go [here](https://chocolatey.org/packages/yarn).
 
 After the project builds, run the test server by running either `npm run start` or `yarn start` in CL. Any changes made in the /src folder will be reloaded and displayed by server-sync!
 
