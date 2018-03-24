@@ -42,7 +42,7 @@ Now in your fork of the game on the main page click `pull request` and make sure
 
 Be sure to create another branch inside of your project if you plan on making more changes after your PR (pull request). type `git branch newBranchNameHere` to create a new branch so you don't mess with the files in your `game-dev` commit. Type `git checkout newBranchNameHere` to work on files from that branch.
 
-If you have changes that need to be made (lets say the repo owner requested changes or there is a merge conflict) simply fetch and pull again (always fetch and pull before making commits! ALWAYS!) make the changes requested locally/resolve conflicts, then push to your fork branch with `git push forkName game-dev`. The changes will automatically take place to your Pull Request! Fancy!
+If you have changes that need to be made (lets say the repo owner requested changes or there is a merge conflict) simply fetch and pull again (always `git fetch` and `git pull` before making commits! ALWAYS!) make the changes requested locally/resolve conflicts, then push to your fork branch with `git push forkName game-dev`. The changes will automatically take place to your Pull Request! Fancy!
 
 
 
