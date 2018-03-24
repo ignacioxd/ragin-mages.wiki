@@ -23,6 +23,8 @@ After the clone is finished and you are in the root directory and type in CL `np
 
 After it is done, copy-paste the local url (example `c:/phaser3-docs/docs/`) into your browser window. From here you can use the search function or scroll the various entries into the API documentation. 
 
+The phaser 3 live examples are [here](https://labs.phaser.io/) or you can clone them to your drive [here](https://github.com/photonstorm/phaser3-examples)
+
 ## Contributing
 
 Fork over the Ragin' Mages repo, go into `/gosch-game/game/` with CL and type `git remote add forkName yourgitforkaddress.git` obviously replace the two last variables with your fork address found on the front page, and whatever you want to name your remote.
