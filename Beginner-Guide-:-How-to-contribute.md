@@ -27,7 +27,7 @@ The phaser 3 live examples are [here](https://labs.phaser.io/) or you can clone 
 
 ## Contributing
 
-Fork over the Ragin' Mages repo, go into `/gosch-game/game/` with CL and type `git remote add forkName yourgitforkaddress.git` obviously replace the two last variables with your fork address found on the front page, and whatever you want to name your remote.
+Fork over the Ragin' Mages repo on you account on github, go into `/gosch-game/game/` with CL and type `git remote add forkName yourgitforkaddress.git` obviously replace the two last variables with your fork address found on the front page you just created, and whatever you want to name your remote. You can always see remotes you have by typing `git remote`. Try to be descriptive! 
 
 
  To see the most recent changes to the project not yet implemented, set your git head by switching to either the `git checkout game-dev` branch or the `git checkout server-dev` branch, whichever you plan on making changes to. The server dev branch is for multiplayer related changes.
