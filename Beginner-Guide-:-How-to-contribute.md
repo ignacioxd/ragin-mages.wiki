@@ -25,9 +25,18 @@ After it is done, copy-paste the local url (example `c:/phaser3-docs/docs/`) int
 
 ## Contributing
 
-Fork over the Ragin' Mages repo, go into `/gosch-game/game/` with CL and type `git remote add forkName yourgitforkaddress.git` obviously replace the two last variables with your fork address found on the front page, and whatever you want to name your remote. To see the most recent changes to the project not yet implemented, set your git head by switching to either the `git checkout game-dev` branch or the `git checkout server-dev` branch, whichever you plan on making changes to. The server dev branch is for multiplayer related changes.
+Fork over the Ragin' Mages repo, go into `/gosch-game/game/` with CL and type `git remote add forkName yourgitforkaddress.git` obviously replace the two last variables with your fork address found on the front page, and whatever you want to name your remote.
 
-When you have made changes and would like to submit them for a Pull Request into the main repo, first type `git fetch` to fetch the latest commits from the dev branch that might have been merged while you were working. Now type `git pull` to merge the files. Then commit your changes with `git add filesToCommit` then git commit when you are ready. To see the files waiting to be added to a commit, type `git status`. If there is no issue with the commit, type `git push yourname game-dev`. This will push the commit to your fork on github.
+
+ To see the most recent changes to the project not yet implemented, set your git head by switching to either the `git checkout game-dev` branch or the `git checkout server-dev` branch, whichever you plan on making changes to. The server dev branch is for multiplayer related changes.
+
+
+When you have made changes and would like to submit them for a Pull Request into the main repo, first type `git fetch` to fetch the latest commits from the dev branch that might have been merged while you were working. Now type `git pull` to merge the files. 
+
+
+Then commit your changes with `git add filesToCommit` then git commit when you are ready. To see the files waiting to be added to a commit, type `git status`. If there is no issue with the commit, type `git push yourname game-dev`. This will push the commit to your fork on github.
+
+
 
 Now in your fork of the game on the main page click `pull request` and make sure you are pushing from `game-dev` to `game-dev` or likewise for `server-dev`. If you try to push to the main repos `master` branch, you will be rejected because commits are first thoroughly tested in the respective dev branches.
 
