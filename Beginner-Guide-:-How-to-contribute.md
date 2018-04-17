@@ -1,29 +1,5 @@
 This is a small guide for people who want to help contributing to Ragin' Mages.
 
-## Installation
-
-Clone the local repo in command line with `git clone https://github.com/ignacioxd/ragin-mages.git`.
-
-Navigate to the folder in CL (command line) by next typing `cd ragin-mages/game`
-
-This is the central area for the project, where dependencies are stored.
-
-To install dependencies needed for the project, in CL, make sure you are in dir `/ragin-mages/game` Then type `npm install` or `yarn install` if you have Yarn installed. For instructions on how to install yarn, go [here](https://chocolatey.org/packages/yarn).
-
-After the project builds, run the test server by running either `npm run start` or `yarn start` in CL. Any changes made in the /src folder will be reloaded and displayed by server-sync!
-
-## Documentation
-
-The best way to make changes to the project and learn the phaser framework is by both installing the local API documentation for phaser, as well as browsing the website with live examples for testing.
-
-
-To build phaser documents, `git clone https://github.com/photonstorm/phaser3-docs && cd phaser3-docs` to build and enter the directory after it is built.
-
-After the clone is finished and you are in the root directory and type in CL `npm run gen` to build the HTML docs file. This can take awhile.
-
-After it is done, copy-paste the local url (example `c:/phaser3-docs/docs/`) into your browser window. From here you can use the search function or scroll the various entries into the API documentation. 
-
-The phaser 3 live examples are [here](https://labs.phaser.io/) or you can clone them to your drive [here](https://github.com/photonstorm/phaser3-examples)
 
 ## Contributing
 
@@ -48,4 +24,16 @@ If you have changes that need to be made (lets say the repo owner requested chan
 
 
 
+## Documentation
+
+The best way to make changes to the project and learn the phaser framework is by both installing the local API documentation for phaser, as well as browsing the website with live examples for testing.
+
+
+To build phaser documents, `git clone https://github.com/photonstorm/phaser3-docs && cd phaser3-docs` to build and enter the directory after it is built.
+
+After the clone is finished and you are in the root directory and type in CL `npm run gen` to build the HTML docs file. This can take awhile.
+
+After it is done, copy-paste the local url (example `c:/phaser3-docs/docs/`) into your browser window. From here you can use the search function or scroll the various entries into the API documentation. 
+
+The phaser 3 live examples are [here](https://labs.phaser.io/) or you can clone them to your drive [here](https://github.com/photonstorm/phaser3-examples)
 
